@@ -1,0 +1,15 @@
+{
+  "visual_ballistics.setting.enabled": "Enable Visual Ballistics",
+  "visual_ballistics.setting.enabled.tooltip": "Predicts arrow trajectory and landing point while drawing a bow or holding a charged crossbow.",
+  "visual_ballistics.setting.show_arc": "Show Trajectory Arc",
+  "visual_ballistics.setting.show_arc.tooltip": "Draws the predicted parabolic flight arc in 3D space.",
+  "visual_ballistics.setting.show_marker": "Show Impact Reticle",
+  "visual_ballistics.setting.show_marker.tooltip": "Draws a yellow square reticle at the predicted impact point.",
+  "visual_ballistics.setting.show_hud": "Show Rangefinder HUD",
+  "visual_ballistics.setting.show_hud.tooltip": "Shows distance (M), flight time, and hit target near the crosshair.",
+  "visual_ballistics.key.category": "Visual Ballistics",
+  "visual_ballistics.key.toggle": "Toggle Visual Ballistics",
+  "visual_ballistics.msg.enabled": "Visual Ballistics: ON",
+  "visual_ballistics.msg.disabled": "Visual Ballistics: OFF",
+  "visual_ballistics.hud.hit_prefix": "HIT: "
+}

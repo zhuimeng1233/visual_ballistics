@@ -1,0 +1,15 @@
+{
+  "visual_ballistics.setting.enabled": "启用可视化弹道",
+  "visual_ballistics.setting.enabled.tooltip": "拉弓蓄力或手持已上膛的弩时计算并显示箭矢落点。",
+  "visual_ballistics.setting.show_arc": "显示抛物线轨迹",
+  "visual_ballistics.setting.show_arc.tooltip": "在 3D 世界中绘制箭矢预计飞行的抛物线弧线。",
+  "visual_ballistics.setting.show_marker": "显示落点方框准星",
+  "visual_ballistics.setting.show_marker.tooltip": "在预计落点位置绘制黄色方框准星。",
+  "visual_ballistics.setting.show_hud": "显示测距 HUD",
+  "visual_ballistics.setting.show_hud.tooltip": "在准星旁显示预计距离（M）、飞行时间与命中目标。",
+  "visual_ballistics.key.category": "可视化弹道",
+  "visual_ballistics.key.toggle": "开关可视化弹道",
+  "visual_ballistics.msg.enabled": "可视化弹道：已开启",
+  "visual_ballistics.msg.disabled": "可视化弹道：已关闭",
+  "visual_ballistics.hud.hit_prefix": "命中: "
+}

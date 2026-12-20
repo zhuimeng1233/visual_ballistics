@@ -1,0 +1,16 @@
+[package]
+name = "mod-visual-ballistics"
+version = "1.0.0"
+edition = "2024"
+license = "MIT"
+description = "Vanilla bow and crossbow ballistic trajectory arc, impact reticle, and rangefinder HUD for Horizon."
+publish = false
+
+[dependencies]
+# The pinned SDK's API crate, fetched into .horizon/sdk/ by `cargo horizon-mod check`.
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }
+
+# Pinned to Horizon Nightly 2026-12-20 · c666da0 (`sdk-c666da0ce8ba97d5542e9d321d40f9df10455e29`).
+# Run `cargo horizon-mod update` to move the pin to a newer Nightly.
+[package.metadata.horizon]
+sdk = "c666da0ce8ba97d5542e9d321d40f9df10455e29"
